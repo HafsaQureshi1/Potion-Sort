@@ -1,4 +1,4 @@
-package com.hafsa.elixir_sort
+package com.hafsa.potionsort
 
 import io.flutter.embedding.android.FlutterActivity
 
